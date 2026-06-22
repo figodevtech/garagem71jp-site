@@ -29,17 +29,17 @@ export function Header() {
           : "bg-white shadow-md",
       )}
     >
-      <div className="mx-auto flex items-center relative justify-center md:justify-between px-6 lg:px-10 py-3">
+      <div className="mx-auto flex items-center relative justify-center md:justify-between px-6 lg:px-10 py-5">
         <MobileMenu />
 
         <Link href="/" className="flex items-center gap-2 flex-row">
           <Image
-            height={50}
-            width={50}
-            src="/images/logos/itamatay-logo.png"
+            height={120}
+            width={120}
+            src="/images/logos/garagem-logo2.png"
             alt="logo"
           />
-          <span className="text-xl font-bold text-primary">Itamatay</span>
+          {/* <span className="text-xl font-bold text-primary">Garagem 71 JP</span> */}
         </Link>
 
         <nav className="hidden items-center gap-6 md:flex">

@@ -92,7 +92,7 @@ export function BannerCarousel({
   if (banners.length === 0) {
     return (
       <div className="w-full aspect-16/5 bg-muted flex items-center justify-center">
-        <span className="text-muted-foreground font-semibold text-lg drop-shadow-sm">Itamatay Veículos</span>
+        <span className="text-muted-foreground font-semibold text-lg drop-shadow-sm">Garagem 71 JP</span>
       </div>
     );
   }

@@ -104,7 +104,7 @@ export default function ShortsClient({ initialVideos }: { initialVideos: ShortVi
     const shareUrl = window.location.origin + `/shorts?v=${item.id}`;
     const shareData = {
       title: `${item.vehicle.brand} ${item.vehicle.model}`,
-      text: item.vehicle.description || "Confira este veículo na Itamatay Veículos!",
+      text: item.vehicle.description || "Confira este veículo na Garagem 71 JP!",
       url: shareUrl,
     };
 

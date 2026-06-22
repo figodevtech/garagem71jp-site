@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: VehicleDetailPageProps) {
   const vehicle = await getVehicleById(id);
   if (!vehicle) return { title: "Veículo não encontrado" };
   return {
-    title: `${vehicle.brand} ${vehicle.model} ${vehicle.version} - Itamatay Veículos`,
+    title: `${vehicle.brand} ${vehicle.model} ${vehicle.version} - Garagem 71 JP`,
     description: vehicle.description,
   };
 }
@@ -222,7 +222,7 @@ export default async function VehicleDetailPage({
                         <div className="mt-4 flex items-center gap-2 rounded-lg bg-secondary p-3">
                           <Shield className="h-5 w-5 shrink-0 text-primary" />
                           <span className="text-xs text-muted-foreground">
-                            Negociação protegida pela Itamatay Veículos. Compre
+                            Negociação protegida pela Garagem 71 JP. Compre
                             com segurança.
                           </span>
                         </div>
