@@ -72,6 +72,7 @@ export default async function VehicleDetailPage({
         (v.brand === vehicle.brand || v.bodyType === vehicle.bodyType),
     )
     .slice(0, 3);
+  const description = vehicle.description.replace(/\\n/g, "\n");
 
   return (
     <div className="flex min-h-screen flex-col">
@@ -210,7 +211,7 @@ export default async function VehicleDetailPage({
                         </Button> */}
                         <Link
                           target="_blank"
-                          href={`https://api.whatsapp.com/send?phone=5583981415579&text=Olá, gostaria de saber mais sobre o veículo ${vehicle.brand} ${vehicle.model} ${vehicle.year} versão ${vehicle.version}`}
+                          href={`https://api.whatsapp.com/send?phone=5583993493223&text=Olá, gostaria de saber mais sobre o veículo ${vehicle.brand} ${vehicle.model} ${vehicle.year} versão ${vehicle.version}`}
                         >
                           <Button
                             variant="outline"
@@ -284,7 +285,7 @@ export default async function VehicleDetailPage({
                         </div> */}
                         <Link
                           target="_blank"
-                          href={`https://api.whatsapp.com/send?phone=5583981415579&text=Olá, gostaria de simular um financiamento para o veículo ${vehicle.brand} ${vehicle.model} ${vehicle.version}.`}
+                          href={`https://api.whatsapp.com/send?phone=5583993493223&text=Olá, gostaria de simular um financiamento para o veículo ${vehicle.brand} ${vehicle.model} ${vehicle.version}.`}
                         >
                           <Button className="w-full bg-primary text-primary-foreground hover:bg-primary/90">
                             Consultar Simulação
@@ -303,8 +304,8 @@ export default async function VehicleDetailPage({
                     <h3 className="mb-3 font-mono text-lg font-bold text-card-foreground">
                       Descrição do anúncio
                     </h3>
-                    <p className="leading-relaxed text-muted-foreground">
-                      {vehicle.description}
+                    <p className="whitespace-pre-line leading-relaxed text-muted-foreground">
+                      {description}
                     </p>
                   </CardContent>
                 </Card>

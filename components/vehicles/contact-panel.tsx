@@ -41,7 +41,7 @@ export function ContactPanel({ vehicle }: ContactPanelProps) {
             </Button> */}
             <Link
               target="_blank"
-              href={`https://api.whatsapp.com/send?phone=5583981415579&text=Olá, gostaria de saber mais sobre o veículo ${vehicle.brand} ${vehicle.model} ${vehicle.year} versão ${vehicle.version}`}
+              href={`https://api.whatsapp.com/send?phone=5583993493223&text=Olá, gostaria de saber mais sobre o veículo ${vehicle.brand} ${vehicle.model} ${vehicle.year} versão ${vehicle.version}`}
             >
               <Button
                 variant="outline"
@@ -114,7 +114,7 @@ export function ContactPanel({ vehicle }: ContactPanelProps) {
             </div> */}
             <Link
               target="_blank"
-              href={`https://api.whatsapp.com/send?phone=5583981415579&text=Olá, gostaria de simular um financiamento para o veículo ${vehicle.brand} ${vehicle.model} ${vehicle.version}.`}
+              href={`https://api.whatsapp.com/send?phone=5583993493223&text=Olá, gostaria de simular um financiamento para o veículo ${vehicle.brand} ${vehicle.model} ${vehicle.version}.`}
             >
               <Button className="w-full bg-primary text-primary-foreground hover:bg-primary/90">
                 Consultar Simulação

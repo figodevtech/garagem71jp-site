@@ -58,14 +58,14 @@ export function Header() {
           </Link>
           <Link
             target="_blank"
-            href={`https://api.whatsapp.com/send?phone=5583981415579`}
+            href={`https://api.whatsapp.com/send?phone=5583993493223`}
             className="text-sm font-medium text-black/80 transition-colors hover:text-black"
           >
             Financiamento
           </Link>
           <Link
             target="_blank"
-            href={`https://api.whatsapp.com/send?phone=5583981415579`}
+            href={`https://api.whatsapp.com/send?phone=5583993493223`}
             className="text-sm font-medium text-black/80 transition-colors hover:text-black"
           >
             Vender
@@ -103,7 +103,7 @@ export function Header() {
           >
             <Link
               target="_blank"
-              href="https://api.whatsapp.com/send?phone=5583981415579&text=Olá,%20gostaria%20de%20anunciar%20um%20veículo%20no%20seu%20site.%20"
+              href="https://api.whatsapp.com/send?phone=5583993493223&text=Olá,%20gostaria%20de%20anunciar%20um%20veículo%20no%20seu%20site.%20"
             >
               Anunciar
             </Link>
